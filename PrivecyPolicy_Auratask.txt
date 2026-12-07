@@ -1,0 +1,48 @@
+PRIVACY POLICY FOR AURATASK
+
+Effective Date: December 7, 2026
+Application Name: AuraTask
+Package / Application ID: com.hpi.aura_task
+Developer / Contact: Nataraja H K (natarajahk.app@gmail.com)
+
+1. Overview
+AuraTask is a personal task, workflow, and mindset reminder application. Your privacy is important to us. This Privacy Policy explains what information AuraTask collects, how it is used, how it is stored, and your rights regarding your data.
+
+2. Information We Collect
+a) Account Information:
+When you create an account or sign in using Email/Password, Email OTP / Magic Link, or Google Sign-In, Firebase Authentication processes your email address, unique user identifier (UID), and (for Google Sign-In) basic profile information such as your display name.
+
+b) User Workspace Content:
+To provide task management and cross-device synchronization, AuraTask stores the content you create within the app:
+- Task titles, categories, priorities, due dates, focus flags, workflow states, waiting/blocker notes, and state transition timestamps.
+- Chime interval preferences, active hours window, mute state, and custom mindset quotes.
+
+c) Local Files (Import & Export):
+When you choose to export or import your task list (XLSX, CSV, PDF, or JSON), AuraTask accesses only the file or folder you explicitly select or export to on your device. AuraTask does not scan or upload unrelated files from your device.
+
+3. How We Use Your Information
+Your information is used strictly to:
+- Authenticate your account and isolate your workspace data to your UID.
+- Synchronize your tasks, chime settings, and custom quotes across your devices via Cloud Firestore.
+- Support offline editing via local Firestore persistence and sync changes when reconnected.
+- Enable on-demand data export and import.
+
+4. Data Storage, Security & Third-Party Services
+- AuraTask uses Google Firebase (Firebase Authentication and Cloud Firestore) as its backend infrastructure.
+- All user data in Cloud Firestore is scoped strictly to your authenticated user ID (`users/{uid}/...`) and protected by Firebase security rules so only your authenticated session can read or write your data.
+- AuraTask does not include third-party advertising SDKs and does not sell, rent, or trade your personal information to third parties.
+
+5. Data Retention & Deletion
+- Your tasks, settings, and custom quotes remain stored in your account until you delete them.
+- Tasks moved to "Approved Done" are automatically marked as archived after 24 hours (and remain in your account unless deleted).
+- You may export your data at any time in XLSX, CSV, PDF, or JSON format, delete individual tasks or custom quotes directly in the app, or request deletion of your account and associated data by contacting natarajahk.app@gmail.com.
+
+6. Children's Privacy
+AuraTask is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13.
+
+7. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any updates will be reflected by updating the Effective Date above.
+
+8. Contact Us
+If you have questions or requests regarding this Privacy Policy or your data, please contact:
+Email: natarajahk.app@gmail.com
